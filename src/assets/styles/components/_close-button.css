@@ -1,0 +1,16 @@
+.close-btn {
+  @apply outline-none;
+}
+
+.close-btn-default {
+  @apply text-xl rounded p-1 text-gray-400 hover:text-gray-600;
+}
+
+button {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 border border-transparent rounded;
+}
+button:disabled,
+button.disabled {
+  pointer-events: none;
+  @apply opacity-30 cursor-not-allowed;
+}

@@ -1,0 +1,11 @@
+.root :global(.input-suffix-end) {
+  height: 100%;
+  right: 0;
+  width: 49px;
+  background: #ced4da;
+  color: white;
+  border-radius: 0px 4px 4px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

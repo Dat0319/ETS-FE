@@ -1,0 +1,32 @@
+.switchCheckbox {
+  @apply relative w-9 h-5 inline-block cursor-pointer;
+}
+
+.switchCheckbox input {
+  @apply absolute opacity-0 w-0 h-0;
+}
+.switchCheckbox .slider {
+  @apply absolute inset-0 bg-[#889199] rounded-3xl;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.switchCheckbox .slider:before {
+  @apply absolute bg-white w-3.5 h-3.5 rounded-full;
+  top: 3px;
+  left: 3px;
+  content: "";
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.switchCheckbox input:checked + .slider {
+  background-color: #0b9600;
+}
+.switchCheckbox input:focus + .slider {
+  box-shadow: 0 0 1px #0b9600;
+}
+
+.switchCheckbox input:checked + .slider:before {
+  transform: translateX(16px);
+}

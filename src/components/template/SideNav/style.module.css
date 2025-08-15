@@ -1,0 +1,80 @@
+.root {
+  position: fixed;
+  top: 0;
+  /* left: ; */
+  min-height: 100vh;
+  transition: all 200ms;
+  z-index: 30;
+  left: -140px;
+  cursor: pointer;
+}
+.root:hover {
+  left: 0;
+}
+
+.root :global(.logo) {
+  display: flex;
+  justify-content: end;
+}
+
+.root:hover :global(.logo) {
+  display: flex;
+  justify-content: center;
+}
+
+.root :global(.logo) svg {
+  width: 35px;
+  height: 28px;
+  transition: all 300ms;
+}
+.root:hover :global(.logo) svg {
+  width: 52px;
+  height: 40px;
+}
+
+.root :global(.nav-title) {
+  display: none;
+  transition: all 100ms;
+}
+.root:hover :global(.nav-title) {
+  display: inline;
+}
+
+.root :global(.menu-item a) {
+  display: flex;
+  justify-content: end;
+  transition: all 100ms;
+  padding-right: 6px;
+
+  @apply text-text-primary font-normal;
+}
+.root:hover :global(.menu-item a) {
+  display: flex;
+  justify-content: start;
+  padding-right: 0px;
+
+  /* @apply text-dark; */
+}
+.sideBarRoot :global(.menu-item a) {
+  @apply text-text-primary font-normal;
+}
+
+.sideBarRoot :global(.menu-item) {
+  @apply rounded-none;
+}
+.sideBarRoot :global(.menu-item:hover),
+.sideBarRoot :global(.menu-item-active) {
+  @apply !bg-background-dark !bg-opacity-5 border-l-2 border-dark !text-dark;
+}
+.sideBarRoot :global(.menu-item:hover a),
+.sideBarRoot :global(.menu-item-active a) {
+  @apply !text-dark;
+}
+
+.sideBarRoot :global(.menu-item:hover) svg path,
+.sideBarRoot :global(.menu-item-active a) svg path {
+  fill: #c0802b;
+}
+.logoMobile {
+  @apply flex flex-col items-center justify-center pt-8 pb-7;
+}

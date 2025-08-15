@@ -1,0 +1,11 @@
+.menu-title {
+  @apply uppercase font-semibold px-3 mt-4 mb-2;
+
+  &.menu-title {
+    @apply text-gray-500;
+  }
+}
+
+.menu {
+  @apply bg-white;
+}

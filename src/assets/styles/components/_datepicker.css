@@ -1,0 +1,9 @@
+.react-datepicker {
+  @apply bg-white border rounded shadow-md;
+}
+.react-datepicker-wrapper {
+  @apply w-full;
+}
+/* .react-datepicker__input-container .type-outline input {
+  @apply input;
+} */

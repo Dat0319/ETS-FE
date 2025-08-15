@@ -1,0 +1,87 @@
+.input {
+  @apply border
+    border-[#CED4DA]
+    rounded
+    w-full
+    py-2 px-3
+    h-9
+    focus:outline-none
+    focus:ring-1
+    focus-within:ring-1
+    appearance-none
+    transition
+    duration-150
+    ease-in-out;
+
+  &::placeholder {
+    @apply text-[#B3B3B3] font-light;
+  }
+
+  &.input-invalid {
+    @apply ring-1 ring-red-500 border-red-500;
+  }
+
+  &.input-lg {
+    @apply text-lg;
+  }
+}
+.input-line {
+  @apply border-t-0 border-r-0 border-l-0 !border-b
+  border-[#CED4DA]
+  outline-none
+  rounded-none
+  w-full
+  py-2 px-3
+  h-9
+  focus:rounded
+  focus:outline-none
+  focus:ring-1
+  focus-within:ring-1
+  appearance-none
+  transition
+  duration-150
+  ease-in-out;
+
+  &.input-invalid {
+    @apply ring-1 ring-red-500 border-red-500;
+  }
+}
+
+.form-control {
+  @apply focus:outline-none
+    focus:ring-1
+    focus-within:ring-1
+    appearance-none
+    transition
+    duration-150
+    ease-in-out;
+}
+.input-addon {
+  @apply flex items-center px-4 rounded-md border border-gray-300 bg-gray-50;
+}
+
+.input-textarea {
+  min-height: 7rem;
+}
+
+.input-wrapper {
+  @apply relative w-full flex;
+}
+
+.input-disabled,
+.input:disabled,
+.input.disabled {
+  @apply bg-gray-100  text-gray-400 cursor-not-allowed;
+  pointer-events: none;
+  &::placeholder {
+    @apply opacity-70;
+  }
+}
+
+.input-suffix-start {
+  @apply absolute top-2/4 transform -translate-y-2/4 left-2.5;
+}
+
+.input-suffix-end {
+  @apply absolute top-2/4 transform -translate-y-2/4 right-2.5 flex;
+}
